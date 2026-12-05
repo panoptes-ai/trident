@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="branding/trident-white-on-blue.png" alt="Trident" width="560">
+  <img src="branding/trident-blue-on-white.png" alt="Trident" width="560">
 </p>
 
 # Trident
