@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="branding/trident-white-on-blue.png" alt="Trident" width="560">
+</p>
+
 # Trident
 
 Copyright © 2026 Panoptes Research, Inc.
